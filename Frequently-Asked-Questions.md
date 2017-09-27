@@ -1,12 +1,14 @@
 **Q1: How do I create a new group?**
-***
 
 Ans: Signup or sign into an account, click on the 'GROUPS +' menu on the side nav enter in the group name, description and select members you want to add to your group then click 'create group' and the new group is added to your dashboard.
-
-**Q2: Who is the admin of a group and can the admin be changed or more added?**
 ***
 
+
+**Q2: Who is the admin of a group and can the admin be changed or more added?**
+
 Ans: The creator of a group is the admin of that group. The admin cannot be changed and more admins cannot be added.
+***
+
 
 **Q3: What's the difference between the groups listed on my side nav and the ones on my main dashboard?**
 ***
