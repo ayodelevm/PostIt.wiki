@@ -1,6 +1,6 @@
 **Q1: How do I create a new group?**
 
-Ans: Signup or sign into an account, click on the ```GROUPS +``` menu on the side nav enter in the group name, description and select members you want to add to your group then click 'create group' and the new group is added to your dashboard.
+Ans: Signup or sign into an account, click on the ```GROUPS +``` menu on the side nav enter in the group name, description and select members you want to add to your group then click ```create group``` and the new group is added to your dashboard.
 ***
 
 
@@ -36,13 +36,13 @@ Ans: Normal sends an in-app notification to all members of the group, Urgent sen
 
 **Q7: How do I add new members to my group?**
 
-Ans: click on the 'add new members' icon and select the users you want to add.
+Ans: click on the ```add new members``` icon and select the users you want to add.
 ***
 
 
 **Q8: How can I Archive messages in my group?**
 
-Ans: Click on the 'Archives' drop-down menu and select 'Archive all messages', then click 'Archive all' in the pop-up to archive all messages.
+Ans: Click on the ```Archives``` drop-down menu and select ```Archive all messages```, then click ```Archive all``` in the pop-up to archive all messages.
 ***
 
 
